@@ -11,6 +11,7 @@ Welcome to the docs wiki!
 - 馬場馬術
   - 規定の動作に対する採点競技
   - 20m×60mの長方形の競技アリーナ内で行う演技の正確さや美しさを競う競技
+  - [競技場の配置](https://www.equitation-japan.com/index.php?menuindex=download&down=down&file=plan.pdf)
   - [採点シート](https://www.equitation-japan.com/index.php?menuindex=download&down=down&file=FEI_GPS_150101-(J).pdf)
 - 障害馬術
   - タイムアタック
