@@ -15,6 +15,14 @@ Welcome to the docs wiki!
 - 総合馬術
   - クロスカントリー
 
+オリンピック競技ではないもの
+
+- エンデュランス
+- レイニング
+- 馬車競技
+- 軽乗
+- パラ馬場馬術
+
 # リンク集
 
 - [公益社団法人 日本馬術連盟 《Japan Equestrian Federation》・日本馬術連盟・日馬連・馬術連盟・公益社団法人　日本馬術連盟](https://www.equitation-japan.com/rules_01.html)
