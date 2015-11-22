@@ -6,6 +6,7 @@
   - 規定の動作に対する採点競技
   - 20m×60mの長方形の競技アリーナ内で行う演技の正確さや美しさを競う競技
   - [競技場の配置](https://www.equitation-japan.com/index.php?menuindex=download&down=down&file=plan.pdf)
+    - [見やすい経路表](http://petitcheval.jp/blogs/keiro-zukai-01)
   - [採点シート](https://www.equitation-japan.com/index.php?menuindex=download&down=down&file=FEI_GPS_150101-(J).pdf)
   - [動画](https://www.youtube.com/watch?v=mN5PGeNq7Fk)
 - 障害馬術
