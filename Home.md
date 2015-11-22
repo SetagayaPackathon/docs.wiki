@@ -27,3 +27,4 @@
 # リンク集
 
 - [公益社団法人 日本馬術連盟 《Japan Equestrian Federation》・日本馬術連盟・日馬連・馬術連盟・公益社団法人　日本馬術連盟](https://www.equitation-japan.com/rules_01.html)
+- [電子ブック](http://jra.jp/ebook/Dressage_Training/_SWF_Window.html?pagecode=93)
